@@ -1,0 +1,2065 @@
+{
+  "id": "salesforce_admin_201",
+  "title": "Salesforce Admin (ADM-201 / Salesforce Certified Administrator)",
+  "updated": "2026-01-11",
+  "disclaimer": "All practice questions in SkillSprint are original and not copied from Salesforce\u2019s exam. They are designed to be similar in style and scope for study purposes.",
+  "domains": [
+    {
+      "id": "cfg_setup",
+      "name": "Configuration & Setup",
+      "weight": 15,
+      "legacy_alias": "Organization Setup"
+    },
+    {
+      "id": "obj_mgr",
+      "name": "Object Manager & Lightning App Builder",
+      "weight": 15,
+      "legacy_alias": "Standard & Custom Objects"
+    },
+    {
+      "id": "automation",
+      "name": "Automation",
+      "weight": 15,
+      "legacy_alias": "Workflow/Process Automation"
+    },
+    {
+      "id": "sales_mkt",
+      "name": "Sales & Marketing Applications",
+      "weight": 10,
+      "legacy_alias": "Sales & Marketing Apps"
+    },
+    {
+      "id": "svc_support",
+      "name": "Service & Support Applications",
+      "weight": 10,
+      "legacy_alias": "Service & Support Apps"
+    },
+    {
+      "id": "prod_collab",
+      "name": "Productivity & Collaboration",
+      "weight": 10,
+      "legacy_alias": "Activity Mgmt & Collaboration"
+    },
+    {
+      "id": "data_analytics",
+      "name": "Data & Analytics Management",
+      "weight": 17,
+      "legacy_alias": "Data Management + Analytics"
+    },
+    {
+      "id": "agentforce_ai",
+      "name": "Agentforce AI",
+      "weight": 8,
+      "legacy_alias": "(New) AI/Agentforce"
+    }
+  ],
+  "knowledgeBase": {
+    "cfg_setup": {
+      "overview": "Org-level defaults and configuration that shape user experience, time/currency behavior, and administrative governance.",
+      "keyTerms": [
+        {
+          "term": "Company Information / Company Profile",
+          "definition": "Org-level details (company name, address, time zone, language, currency, etc.) used as defaults and for compliance/auditing."
+        },
+        {
+          "term": "Org ID",
+          "definition": "Unique identifier for a Salesforce org; used in support, integrations, and environment awareness."
+        },
+        {
+          "term": "UI Features",
+          "definition": "Admin-controlled user interface options that affect the end-user experience."
+        },
+        {
+          "term": "Default Settings",
+          "definition": "Org-wide defaults for platform features and behaviors (some in Setup; some per object)."
+        },
+        {
+          "term": "Business Hours",
+          "definition": "Defines working hours used by time-based processes (case escalation, entitlement milestones, etc.)."
+        },
+        {
+          "term": "Holidays",
+          "definition": "Non-working dates tied to Business Hours so time calculations skip them."
+        },
+        {
+          "term": "Fiscal Year",
+          "definition": "Standard or custom fiscal periods that drive forecasting and time-based reporting groupings."
+        },
+        {
+          "term": "Currency Management",
+          "definition": "Single or multiple currencies; impacts conversion rates and reporting."
+        },
+        {
+          "term": "Locale Settings",
+          "definition": "Language, date/time formats, number formats; affects UI and data entry."
+        },
+        {
+          "term": "List Views",
+          "definition": "Saved filters on object records; can be personal or shared; can drive Kanban."
+        },
+        {
+          "term": "Search Settings",
+          "definition": "Search results configuration & search layouts that affect which fields are searchable/returned."
+        },
+        {
+          "term": "Homepage Layouts",
+          "definition": "Controls components shown on classic home page (legacy) and some personalization concepts."
+        },
+        {
+          "term": "Setup Audit Trail",
+          "definition": "Log of admin configuration changes; key for troubleshooting and governance."
+        },
+        {
+          "term": "Login Hours / IP Ranges",
+          "definition": "Profile-level constraints controlling when/where users can log in (part of security)."
+        }
+      ],
+      "deepDive": [
+        {
+          "title": "How these settings interact (mental model)",
+          "body": [
+            "Configuration & Setup is the org-defaults layer. It sets guardrails and defaults that other features inherit: users, data entry, automation timing, and reporting behavior.",
+            "Locale + currency + fiscal year shape how values are entered/displayed and how time/currency roll up in reports.",
+            "Business Hours + Holidays control time calculations used by service features (escalation rules, entitlements, milestones)."
+          ]
+        },
+        {
+          "title": "Common admin pitfalls (exam-style)",
+          "body": [
+            "Changing fiscal year after stakeholders rely on reporting can create confusion and unexpected report groupings.",
+            "Multi-currency affects rollups and reporting; understand corporate currency and dated exchange rates.",
+            "List view access can be blocked by sharing/folder permissions\u2014common 'why can\u2019t the user see it?' scenario."
+          ]
+        },
+        {
+          "title": "Best practices",
+          "body": [
+            "Set baseline org settings early (company info, locale, currency, fiscal year) before heavy automation/reporting.",
+            "Use Setup Audit Trail as a first stop when a setting 'suddenly changed'.",
+            "Keep Business Hours aligned with real operations; update Holidays annually."
+          ]
+        }
+      ]
+    }
+  },
+  "quizzes": {
+    "cfg_setup": [
+      {
+        "id": "cfg_setup_quiz1",
+        "title": "Quiz 1",
+        "questionIds": [
+          "cfg_setup_q1",
+          "cfg_setup_q2",
+          "cfg_setup_q3",
+          "cfg_setup_q4",
+          "cfg_setup_q5"
+        ]
+      },
+      {
+        "id": "cfg_setup_quiz2",
+        "title": "Quiz 2",
+        "questionIds": [
+          "cfg_setup_q6",
+          "cfg_setup_q7",
+          "cfg_setup_q8",
+          "cfg_setup_q9",
+          "cfg_setup_q10"
+        ]
+      },
+      {
+        "id": "cfg_setup_quiz3",
+        "title": "Quiz 3",
+        "questionIds": [
+          "cfg_setup_q11",
+          "cfg_setup_q12",
+          "cfg_setup_q13",
+          "cfg_setup_q14",
+          "cfg_setup_q15"
+        ]
+      }
+    ],
+    "obj_mgr": [
+      {
+        "id": "obj_mgr_quiz1",
+        "title": "Quiz 1",
+        "questionIds": [
+          "obj_mgr_q1",
+          "obj_mgr_q2",
+          "obj_mgr_q3",
+          "obj_mgr_q4",
+          "obj_mgr_q5"
+        ]
+      },
+      {
+        "id": "obj_mgr_quiz2",
+        "title": "Quiz 2",
+        "questionIds": [
+          "obj_mgr_q6",
+          "obj_mgr_q7",
+          "obj_mgr_q8",
+          "obj_mgr_q9",
+          "obj_mgr_q10"
+        ]
+      },
+      {
+        "id": "obj_mgr_quiz3",
+        "title": "Quiz 3",
+        "questionIds": [
+          "obj_mgr_q11",
+          "obj_mgr_q12",
+          "obj_mgr_q13",
+          "obj_mgr_q14",
+          "obj_mgr_q15"
+        ]
+      }
+    ],
+    "automation": [
+      {
+        "id": "automation_quiz1",
+        "title": "Quiz 1",
+        "questionIds": [
+          "automation_q1",
+          "automation_q2",
+          "automation_q3",
+          "automation_q4",
+          "automation_q5"
+        ]
+      },
+      {
+        "id": "automation_quiz2",
+        "title": "Quiz 2",
+        "questionIds": [
+          "automation_q6",
+          "automation_q7",
+          "automation_q8",
+          "automation_q9",
+          "automation_q10"
+        ]
+      },
+      {
+        "id": "automation_quiz3",
+        "title": "Quiz 3",
+        "questionIds": [
+          "automation_q11",
+          "automation_q12",
+          "automation_q13",
+          "automation_q14",
+          "automation_q15"
+        ]
+      }
+    ],
+    "sales_mkt": [
+      {
+        "id": "sales_mkt_quiz1",
+        "title": "Quiz 1",
+        "questionIds": [
+          "sales_mkt_q1",
+          "sales_mkt_q2",
+          "sales_mkt_q3",
+          "sales_mkt_q4",
+          "sales_mkt_q5"
+        ]
+      },
+      {
+        "id": "sales_mkt_quiz2",
+        "title": "Quiz 2",
+        "questionIds": [
+          "sales_mkt_q6",
+          "sales_mkt_q7",
+          "sales_mkt_q8",
+          "sales_mkt_q9",
+          "sales_mkt_q10"
+        ]
+      },
+      {
+        "id": "sales_mkt_quiz3",
+        "title": "Quiz 3",
+        "questionIds": [
+          "sales_mkt_q11",
+          "sales_mkt_q12",
+          "sales_mkt_q13",
+          "sales_mkt_q14",
+          "sales_mkt_q15"
+        ]
+      }
+    ],
+    "svc_support": [
+      {
+        "id": "svc_support_quiz1",
+        "title": "Quiz 1",
+        "questionIds": [
+          "svc_support_q1",
+          "svc_support_q2",
+          "svc_support_q3",
+          "svc_support_q4",
+          "svc_support_q5"
+        ]
+      },
+      {
+        "id": "svc_support_quiz2",
+        "title": "Quiz 2",
+        "questionIds": [
+          "svc_support_q6",
+          "svc_support_q7",
+          "svc_support_q8",
+          "svc_support_q9",
+          "svc_support_q10"
+        ]
+      },
+      {
+        "id": "svc_support_quiz3",
+        "title": "Quiz 3",
+        "questionIds": [
+          "svc_support_q11",
+          "svc_support_q12",
+          "svc_support_q13",
+          "svc_support_q14",
+          "svc_support_q15"
+        ]
+      }
+    ],
+    "prod_collab": [
+      {
+        "id": "prod_collab_quiz1",
+        "title": "Quiz 1",
+        "questionIds": [
+          "prod_collab_q1",
+          "prod_collab_q2",
+          "prod_collab_q3",
+          "prod_collab_q4",
+          "prod_collab_q5"
+        ]
+      },
+      {
+        "id": "prod_collab_quiz2",
+        "title": "Quiz 2",
+        "questionIds": [
+          "prod_collab_q6",
+          "prod_collab_q7",
+          "prod_collab_q8",
+          "prod_collab_q9",
+          "prod_collab_q10"
+        ]
+      },
+      {
+        "id": "prod_collab_quiz3",
+        "title": "Quiz 3",
+        "questionIds": [
+          "prod_collab_q11",
+          "prod_collab_q12",
+          "prod_collab_q13",
+          "prod_collab_q14",
+          "prod_collab_q15"
+        ]
+      }
+    ],
+    "data_analytics": [
+      {
+        "id": "data_analytics_quiz1",
+        "title": "Quiz 1",
+        "questionIds": [
+          "data_analytics_q1",
+          "data_analytics_q2",
+          "data_analytics_q3",
+          "data_analytics_q4",
+          "data_analytics_q5"
+        ]
+      },
+      {
+        "id": "data_analytics_quiz2",
+        "title": "Quiz 2",
+        "questionIds": [
+          "data_analytics_q6",
+          "data_analytics_q7",
+          "data_analytics_q8",
+          "data_analytics_q9",
+          "data_analytics_q10"
+        ]
+      },
+      {
+        "id": "data_analytics_quiz3",
+        "title": "Quiz 3",
+        "questionIds": [
+          "data_analytics_q11",
+          "data_analytics_q12",
+          "data_analytics_q13",
+          "data_analytics_q14",
+          "data_analytics_q15"
+        ]
+      }
+    ],
+    "agentforce_ai": [
+      {
+        "id": "agentforce_ai_quiz1",
+        "title": "Quiz 1",
+        "questionIds": [
+          "agentforce_ai_q1",
+          "agentforce_ai_q2",
+          "agentforce_ai_q3",
+          "agentforce_ai_q4",
+          "agentforce_ai_q5"
+        ]
+      },
+      {
+        "id": "agentforce_ai_quiz2",
+        "title": "Quiz 2",
+        "questionIds": [
+          "agentforce_ai_q6",
+          "agentforce_ai_q7",
+          "agentforce_ai_q8",
+          "agentforce_ai_q9",
+          "agentforce_ai_q10"
+        ]
+      },
+      {
+        "id": "agentforce_ai_quiz3",
+        "title": "Quiz 3",
+        "questionIds": [
+          "agentforce_ai_q11",
+          "agentforce_ai_q12",
+          "agentforce_ai_q13",
+          "agentforce_ai_q14",
+          "agentforce_ai_q15"
+        ]
+      }
+    ]
+  },
+  "questions": {
+    "cfg_setup_q1": {
+      "id": "cfg_setup_q1",
+      "prompt": "A support team works 9am\u20135pm Monday\u2013Friday and is closed on federal holidays. Which configuration ensures escalation rules calculate time correctly?",
+      "choices": [
+        "Create Business Hours and add Holidays; reference Business Hours in escalation rules",
+        "Enable multi-currency and set a custom fiscal year",
+        "Create a public list view for Cases and pin it to the navigation bar",
+        "Set login hours on the user profile only"
+      ],
+      "answerIndex": 0,
+      "explanation": "Escalations can reference Business Hours, and Holidays let Salesforce skip non-working days when calculating time.",
+      "difficulty": "medium"
+    },
+    "cfg_setup_q2": {
+      "id": "cfg_setup_q2",
+      "prompt": "An org operates in the US and Europe and needs opportunity amounts reported consistently. What is the best first step when multiple currencies are required?",
+      "choices": [
+        "Enable multi-currency and define corporate currency and dated exchange rates",
+        "Create a custom number field for 'Converted Amount' on Opportunity",
+        "Change the org language to English (UK)",
+        "Use a report formula to multiply amounts by a fixed rate"
+      ],
+      "answerIndex": 0,
+      "explanation": "Multi-currency is the standard capability; corporate currency + dated rates support accurate reporting.",
+      "difficulty": "hard"
+    },
+    "cfg_setup_q3": {
+      "id": "cfg_setup_q3",
+      "prompt": "Where would you check to confirm an admin recently changed a critical Setup setting?",
+      "choices": [
+        "Setup Audit Trail",
+        "Field History Tracking",
+        "Debug Logs",
+        "Report Subscription History"
+      ],
+      "answerIndex": 0,
+      "explanation": "Setup Audit Trail tracks many administrative changes in Setup and is designed for governance/troubleshooting.",
+      "difficulty": "medium"
+    },
+    "cfg_setup_q4": {
+      "id": "cfg_setup_q4",
+      "prompt": "A support team works 9am\u20135pm Monday\u2013Friday and is closed on federal holidays. Which configuration ensures escalation rules calculate time correctly?",
+      "choices": [
+        "Create Business Hours and add Holidays; reference Business Hours in escalation rules",
+        "Enable multi-currency and set a custom fiscal year",
+        "Create a public list view for Cases and pin it to the navigation bar",
+        "Set login hours on the user profile only"
+      ],
+      "answerIndex": 0,
+      "explanation": "Escalations can reference Business Hours, and Holidays let Salesforce skip non-working days when calculating time.",
+      "difficulty": "medium"
+    },
+    "cfg_setup_q5": {
+      "id": "cfg_setup_q5",
+      "prompt": "An org operates in the US and Europe and needs opportunity amounts reported consistently. What is the best first step when multiple currencies are required?",
+      "choices": [
+        "Enable multi-currency and define corporate currency and dated exchange rates",
+        "Create a custom number field for 'Converted Amount' on Opportunity",
+        "Change the org language to English (UK)",
+        "Use a report formula to multiply amounts by a fixed rate"
+      ],
+      "answerIndex": 0,
+      "explanation": "Multi-currency is the standard capability; corporate currency + dated rates support accurate reporting.",
+      "difficulty": "medium"
+    },
+    "cfg_setup_q6": {
+      "id": "cfg_setup_q6",
+      "prompt": "Where would you check to confirm an admin recently changed a critical Setup setting?",
+      "choices": [
+        "Setup Audit Trail",
+        "Field History Tracking",
+        "Debug Logs",
+        "Report Subscription History"
+      ],
+      "answerIndex": 0,
+      "explanation": "Setup Audit Trail tracks many administrative changes in Setup and is designed for governance/troubleshooting.",
+      "difficulty": "medium"
+    },
+    "cfg_setup_q7": {
+      "id": "cfg_setup_q7",
+      "prompt": "A support team works 9am\u20135pm Monday\u2013Friday and is closed on federal holidays. Which configuration ensures escalation rules calculate time correctly?",
+      "choices": [
+        "Create Business Hours and add Holidays; reference Business Hours in escalation rules",
+        "Enable multi-currency and set a custom fiscal year",
+        "Create a public list view for Cases and pin it to the navigation bar",
+        "Set login hours on the user profile only"
+      ],
+      "answerIndex": 0,
+      "explanation": "Escalations can reference Business Hours, and Holidays let Salesforce skip non-working days when calculating time.",
+      "difficulty": "medium"
+    },
+    "cfg_setup_q8": {
+      "id": "cfg_setup_q8",
+      "prompt": "An org operates in the US and Europe and needs opportunity amounts reported consistently. What is the best first step when multiple currencies are required?",
+      "choices": [
+        "Enable multi-currency and define corporate currency and dated exchange rates",
+        "Create a custom number field for 'Converted Amount' on Opportunity",
+        "Change the org language to English (UK)",
+        "Use a report formula to multiply amounts by a fixed rate"
+      ],
+      "answerIndex": 0,
+      "explanation": "Multi-currency is the standard capability; corporate currency + dated rates support accurate reporting.",
+      "difficulty": "easy"
+    },
+    "cfg_setup_q9": {
+      "id": "cfg_setup_q9",
+      "prompt": "Where would you check to confirm an admin recently changed a critical Setup setting?",
+      "choices": [
+        "Setup Audit Trail",
+        "Field History Tracking",
+        "Debug Logs",
+        "Report Subscription History"
+      ],
+      "answerIndex": 0,
+      "explanation": "Setup Audit Trail tracks many administrative changes in Setup and is designed for governance/troubleshooting.",
+      "difficulty": "hard"
+    },
+    "cfg_setup_q10": {
+      "id": "cfg_setup_q10",
+      "prompt": "A support team works 9am\u20135pm Monday\u2013Friday and is closed on federal holidays. Which configuration ensures escalation rules calculate time correctly?",
+      "choices": [
+        "Create Business Hours and add Holidays; reference Business Hours in escalation rules",
+        "Enable multi-currency and set a custom fiscal year",
+        "Create a public list view for Cases and pin it to the navigation bar",
+        "Set login hours on the user profile only"
+      ],
+      "answerIndex": 0,
+      "explanation": "Escalations can reference Business Hours, and Holidays let Salesforce skip non-working days when calculating time.",
+      "difficulty": "medium"
+    },
+    "cfg_setup_q11": {
+      "id": "cfg_setup_q11",
+      "prompt": "An org operates in the US and Europe and needs opportunity amounts reported consistently. What is the best first step when multiple currencies are required?",
+      "choices": [
+        "Enable multi-currency and define corporate currency and dated exchange rates",
+        "Create a custom number field for 'Converted Amount' on Opportunity",
+        "Change the org language to English (UK)",
+        "Use a report formula to multiply amounts by a fixed rate"
+      ],
+      "answerIndex": 0,
+      "explanation": "Multi-currency is the standard capability; corporate currency + dated rates support accurate reporting.",
+      "difficulty": "medium"
+    },
+    "cfg_setup_q12": {
+      "id": "cfg_setup_q12",
+      "prompt": "Where would you check to confirm an admin recently changed a critical Setup setting?",
+      "choices": [
+        "Setup Audit Trail",
+        "Field History Tracking",
+        "Debug Logs",
+        "Report Subscription History"
+      ],
+      "answerIndex": 0,
+      "explanation": "Setup Audit Trail tracks many administrative changes in Setup and is designed for governance/troubleshooting.",
+      "difficulty": "easy"
+    },
+    "cfg_setup_q13": {
+      "id": "cfg_setup_q13",
+      "prompt": "A support team works 9am\u20135pm Monday\u2013Friday and is closed on federal holidays. Which configuration ensures escalation rules calculate time correctly?",
+      "choices": [
+        "Create Business Hours and add Holidays; reference Business Hours in escalation rules",
+        "Enable multi-currency and set a custom fiscal year",
+        "Create a public list view for Cases and pin it to the navigation bar",
+        "Set login hours on the user profile only"
+      ],
+      "answerIndex": 0,
+      "explanation": "Escalations can reference Business Hours, and Holidays let Salesforce skip non-working days when calculating time.",
+      "difficulty": "medium"
+    },
+    "cfg_setup_q14": {
+      "id": "cfg_setup_q14",
+      "prompt": "An org operates in the US and Europe and needs opportunity amounts reported consistently. What is the best first step when multiple currencies are required?",
+      "choices": [
+        "Enable multi-currency and define corporate currency and dated exchange rates",
+        "Create a custom number field for 'Converted Amount' on Opportunity",
+        "Change the org language to English (UK)",
+        "Use a report formula to multiply amounts by a fixed rate"
+      ],
+      "answerIndex": 0,
+      "explanation": "Multi-currency is the standard capability; corporate currency + dated rates support accurate reporting.",
+      "difficulty": "medium"
+    },
+    "cfg_setup_q15": {
+      "id": "cfg_setup_q15",
+      "prompt": "Where would you check to confirm an admin recently changed a critical Setup setting?",
+      "choices": [
+        "Setup Audit Trail",
+        "Field History Tracking",
+        "Debug Logs",
+        "Report Subscription History"
+      ],
+      "answerIndex": 0,
+      "explanation": "Setup Audit Trail tracks many administrative changes in Setup and is designed for governance/troubleshooting.",
+      "difficulty": "medium"
+    },
+    "obj_mgr_q1": {
+      "id": "obj_mgr_q1",
+      "prompt": "A company wants child records deleted automatically when the parent is deleted and wants the child to inherit record access from the parent. Which relationship is best?",
+      "choices": [
+        "Master-Detail relationship",
+        "Lookup relationship",
+        "External relationship",
+        "Many-to-many without a junction object"
+      ],
+      "answerIndex": 0,
+      "explanation": "Master-Detail enforces ownership/security inheritance and cascade delete.",
+      "difficulty": "medium"
+    },
+    "obj_mgr_q2": {
+      "id": "obj_mgr_q2",
+      "prompt": "You need different page layouts for the same object based on business process. Which feature is designed for this?",
+      "choices": [
+        "Record Types",
+        "Validation Rules",
+        "Duplicate Rules",
+        "Public Groups"
+      ],
+      "answerIndex": 0,
+      "explanation": "Record Types allow different business processes, picklist values, and page layouts per record type.",
+      "difficulty": "hard"
+    },
+    "obj_mgr_q3": {
+      "id": "obj_mgr_q3",
+      "prompt": "A field must be required only for a specific group of users. What is typically the best approach?",
+      "choices": [
+        "Use a validation rule with user/profile conditions",
+        "Make the field required at the field level (FLS)",
+        "Remove the field from all page layouts",
+        "Create a new object instead"
+      ],
+      "answerIndex": 0,
+      "explanation": "Validation rules can enforce conditional requiredness based on user context and record state.",
+      "difficulty": "hard"
+    },
+    "obj_mgr_q4": {
+      "id": "obj_mgr_q4",
+      "prompt": "A company wants child records deleted automatically when the parent is deleted and wants the child to inherit record access from the parent. Which relationship is best?",
+      "choices": [
+        "Master-Detail relationship",
+        "Lookup relationship",
+        "External relationship",
+        "Many-to-many without a junction object"
+      ],
+      "answerIndex": 0,
+      "explanation": "Master-Detail enforces ownership/security inheritance and cascade delete.",
+      "difficulty": "medium"
+    },
+    "obj_mgr_q5": {
+      "id": "obj_mgr_q5",
+      "prompt": "You need different page layouts for the same object based on business process. Which feature is designed for this?",
+      "choices": [
+        "Record Types",
+        "Validation Rules",
+        "Duplicate Rules",
+        "Public Groups"
+      ],
+      "answerIndex": 0,
+      "explanation": "Record Types allow different business processes, picklist values, and page layouts per record type.",
+      "difficulty": "medium"
+    },
+    "obj_mgr_q6": {
+      "id": "obj_mgr_q6",
+      "prompt": "A field must be required only for a specific group of users. What is typically the best approach?",
+      "choices": [
+        "Use a validation rule with user/profile conditions",
+        "Make the field required at the field level (FLS)",
+        "Remove the field from all page layouts",
+        "Create a new object instead"
+      ],
+      "answerIndex": 0,
+      "explanation": "Validation rules can enforce conditional requiredness based on user context and record state.",
+      "difficulty": "medium"
+    },
+    "obj_mgr_q7": {
+      "id": "obj_mgr_q7",
+      "prompt": "A company wants child records deleted automatically when the parent is deleted and wants the child to inherit record access from the parent. Which relationship is best?",
+      "choices": [
+        "Master-Detail relationship",
+        "Lookup relationship",
+        "External relationship",
+        "Many-to-many without a junction object"
+      ],
+      "answerIndex": 0,
+      "explanation": "Master-Detail enforces ownership/security inheritance and cascade delete.",
+      "difficulty": "medium"
+    },
+    "obj_mgr_q8": {
+      "id": "obj_mgr_q8",
+      "prompt": "You need different page layouts for the same object based on business process. Which feature is designed for this?",
+      "choices": [
+        "Record Types",
+        "Validation Rules",
+        "Duplicate Rules",
+        "Public Groups"
+      ],
+      "answerIndex": 0,
+      "explanation": "Record Types allow different business processes, picklist values, and page layouts per record type.",
+      "difficulty": "medium"
+    },
+    "obj_mgr_q9": {
+      "id": "obj_mgr_q9",
+      "prompt": "A field must be required only for a specific group of users. What is typically the best approach?",
+      "choices": [
+        "Use a validation rule with user/profile conditions",
+        "Make the field required at the field level (FLS)",
+        "Remove the field from all page layouts",
+        "Create a new object instead"
+      ],
+      "answerIndex": 0,
+      "explanation": "Validation rules can enforce conditional requiredness based on user context and record state.",
+      "difficulty": "medium"
+    },
+    "obj_mgr_q10": {
+      "id": "obj_mgr_q10",
+      "prompt": "A company wants child records deleted automatically when the parent is deleted and wants the child to inherit record access from the parent. Which relationship is best?",
+      "choices": [
+        "Master-Detail relationship",
+        "Lookup relationship",
+        "External relationship",
+        "Many-to-many without a junction object"
+      ],
+      "answerIndex": 0,
+      "explanation": "Master-Detail enforces ownership/security inheritance and cascade delete.",
+      "difficulty": "hard"
+    },
+    "obj_mgr_q11": {
+      "id": "obj_mgr_q11",
+      "prompt": "You need different page layouts for the same object based on business process. Which feature is designed for this?",
+      "choices": [
+        "Record Types",
+        "Validation Rules",
+        "Duplicate Rules",
+        "Public Groups"
+      ],
+      "answerIndex": 0,
+      "explanation": "Record Types allow different business processes, picklist values, and page layouts per record type.",
+      "difficulty": "medium"
+    },
+    "obj_mgr_q12": {
+      "id": "obj_mgr_q12",
+      "prompt": "A field must be required only for a specific group of users. What is typically the best approach?",
+      "choices": [
+        "Use a validation rule with user/profile conditions",
+        "Make the field required at the field level (FLS)",
+        "Remove the field from all page layouts",
+        "Create a new object instead"
+      ],
+      "answerIndex": 0,
+      "explanation": "Validation rules can enforce conditional requiredness based on user context and record state.",
+      "difficulty": "hard"
+    },
+    "obj_mgr_q13": {
+      "id": "obj_mgr_q13",
+      "prompt": "A company wants child records deleted automatically when the parent is deleted and wants the child to inherit record access from the parent. Which relationship is best?",
+      "choices": [
+        "Master-Detail relationship",
+        "Lookup relationship",
+        "External relationship",
+        "Many-to-many without a junction object"
+      ],
+      "answerIndex": 0,
+      "explanation": "Master-Detail enforces ownership/security inheritance and cascade delete.",
+      "difficulty": "medium"
+    },
+    "obj_mgr_q14": {
+      "id": "obj_mgr_q14",
+      "prompt": "You need different page layouts for the same object based on business process. Which feature is designed for this?",
+      "choices": [
+        "Record Types",
+        "Validation Rules",
+        "Duplicate Rules",
+        "Public Groups"
+      ],
+      "answerIndex": 0,
+      "explanation": "Record Types allow different business processes, picklist values, and page layouts per record type.",
+      "difficulty": "easy"
+    },
+    "obj_mgr_q15": {
+      "id": "obj_mgr_q15",
+      "prompt": "A field must be required only for a specific group of users. What is typically the best approach?",
+      "choices": [
+        "Use a validation rule with user/profile conditions",
+        "Make the field required at the field level (FLS)",
+        "Remove the field from all page layouts",
+        "Create a new object instead"
+      ],
+      "answerIndex": 0,
+      "explanation": "Validation rules can enforce conditional requiredness based on user context and record state.",
+      "difficulty": "easy"
+    },
+    "automation_q1": {
+      "id": "automation_q1",
+      "prompt": "Requirement: 'When an Opportunity is Closed Won, create a follow-up Task and notify the account team.' Which tool is the best primary choice?",
+      "choices": [
+        "Record-Triggered Flow",
+        "Approval Process",
+        "Einstein Activity Capture",
+        "Manual email template only"
+      ],
+      "answerIndex": 0,
+      "explanation": "Record-triggered Flow is the modern standard for automating actions based on record changes.",
+      "difficulty": "easy"
+    },
+    "automation_q2": {
+      "id": "automation_q2",
+      "prompt": "A manager must approve discount requests above 20%. Which automation feature best matches this need?",
+      "choices": [
+        "Approval Process",
+        "Scheduled Flow",
+        "Email-to-Case",
+        "Dynamic Forms"
+      ],
+      "answerIndex": 0,
+      "explanation": "Approval Processes provide structured, auditable approvals with escalation and reassignment.",
+      "difficulty": "medium"
+    },
+    "automation_q3": {
+      "id": "automation_q3",
+      "prompt": "You need to update thousands of records nightly based on criteria and avoid limits. What\u2019s the best direction?",
+      "choices": [
+        "Use Scheduled Flow and consider Batch Apex if complexity grows",
+        "Use a screen flow and have users run it one-by-one",
+        "Use a validation rule to update values",
+        "Use a dashboard refresh"
+      ],
+      "answerIndex": 0,
+      "explanation": "Scheduled automation handles background updates; for complex high-volume, Batch Apex may be needed.",
+      "difficulty": "medium"
+    },
+    "automation_q4": {
+      "id": "automation_q4",
+      "prompt": "Requirement: 'When an Opportunity is Closed Won, create a follow-up Task and notify the account team.' Which tool is the best primary choice?",
+      "choices": [
+        "Record-Triggered Flow",
+        "Approval Process",
+        "Einstein Activity Capture",
+        "Manual email template only"
+      ],
+      "answerIndex": 0,
+      "explanation": "Record-triggered Flow is the modern standard for automating actions based on record changes.",
+      "difficulty": "medium"
+    },
+    "automation_q5": {
+      "id": "automation_q5",
+      "prompt": "A manager must approve discount requests above 20%. Which automation feature best matches this need?",
+      "choices": [
+        "Approval Process",
+        "Scheduled Flow",
+        "Email-to-Case",
+        "Dynamic Forms"
+      ],
+      "answerIndex": 0,
+      "explanation": "Approval Processes provide structured, auditable approvals with escalation and reassignment.",
+      "difficulty": "easy"
+    },
+    "automation_q6": {
+      "id": "automation_q6",
+      "prompt": "You need to update thousands of records nightly based on criteria and avoid limits. What\u2019s the best direction?",
+      "choices": [
+        "Use Scheduled Flow and consider Batch Apex if complexity grows",
+        "Use a screen flow and have users run it one-by-one",
+        "Use a validation rule to update values",
+        "Use a dashboard refresh"
+      ],
+      "answerIndex": 0,
+      "explanation": "Scheduled automation handles background updates; for complex high-volume, Batch Apex may be needed.",
+      "difficulty": "hard"
+    },
+    "automation_q7": {
+      "id": "automation_q7",
+      "prompt": "Requirement: 'When an Opportunity is Closed Won, create a follow-up Task and notify the account team.' Which tool is the best primary choice?",
+      "choices": [
+        "Record-Triggered Flow",
+        "Approval Process",
+        "Einstein Activity Capture",
+        "Manual email template only"
+      ],
+      "answerIndex": 0,
+      "explanation": "Record-triggered Flow is the modern standard for automating actions based on record changes.",
+      "difficulty": "medium"
+    },
+    "automation_q8": {
+      "id": "automation_q8",
+      "prompt": "A manager must approve discount requests above 20%. Which automation feature best matches this need?",
+      "choices": [
+        "Approval Process",
+        "Scheduled Flow",
+        "Email-to-Case",
+        "Dynamic Forms"
+      ],
+      "answerIndex": 0,
+      "explanation": "Approval Processes provide structured, auditable approvals with escalation and reassignment.",
+      "difficulty": "medium"
+    },
+    "automation_q9": {
+      "id": "automation_q9",
+      "prompt": "You need to update thousands of records nightly based on criteria and avoid limits. What\u2019s the best direction?",
+      "choices": [
+        "Use Scheduled Flow and consider Batch Apex if complexity grows",
+        "Use a screen flow and have users run it one-by-one",
+        "Use a validation rule to update values",
+        "Use a dashboard refresh"
+      ],
+      "answerIndex": 0,
+      "explanation": "Scheduled automation handles background updates; for complex high-volume, Batch Apex may be needed.",
+      "difficulty": "medium"
+    },
+    "automation_q10": {
+      "id": "automation_q10",
+      "prompt": "Requirement: 'When an Opportunity is Closed Won, create a follow-up Task and notify the account team.' Which tool is the best primary choice?",
+      "choices": [
+        "Record-Triggered Flow",
+        "Approval Process",
+        "Einstein Activity Capture",
+        "Manual email template only"
+      ],
+      "answerIndex": 0,
+      "explanation": "Record-triggered Flow is the modern standard for automating actions based on record changes.",
+      "difficulty": "medium"
+    },
+    "automation_q11": {
+      "id": "automation_q11",
+      "prompt": "A manager must approve discount requests above 20%. Which automation feature best matches this need?",
+      "choices": [
+        "Approval Process",
+        "Scheduled Flow",
+        "Email-to-Case",
+        "Dynamic Forms"
+      ],
+      "answerIndex": 0,
+      "explanation": "Approval Processes provide structured, auditable approvals with escalation and reassignment.",
+      "difficulty": "easy"
+    },
+    "automation_q12": {
+      "id": "automation_q12",
+      "prompt": "You need to update thousands of records nightly based on criteria and avoid limits. What\u2019s the best direction?",
+      "choices": [
+        "Use Scheduled Flow and consider Batch Apex if complexity grows",
+        "Use a screen flow and have users run it one-by-one",
+        "Use a validation rule to update values",
+        "Use a dashboard refresh"
+      ],
+      "answerIndex": 0,
+      "explanation": "Scheduled automation handles background updates; for complex high-volume, Batch Apex may be needed.",
+      "difficulty": "hard"
+    },
+    "automation_q13": {
+      "id": "automation_q13",
+      "prompt": "Requirement: 'When an Opportunity is Closed Won, create a follow-up Task and notify the account team.' Which tool is the best primary choice?",
+      "choices": [
+        "Record-Triggered Flow",
+        "Approval Process",
+        "Einstein Activity Capture",
+        "Manual email template only"
+      ],
+      "answerIndex": 0,
+      "explanation": "Record-triggered Flow is the modern standard for automating actions based on record changes.",
+      "difficulty": "easy"
+    },
+    "automation_q14": {
+      "id": "automation_q14",
+      "prompt": "A manager must approve discount requests above 20%. Which automation feature best matches this need?",
+      "choices": [
+        "Approval Process",
+        "Scheduled Flow",
+        "Email-to-Case",
+        "Dynamic Forms"
+      ],
+      "answerIndex": 0,
+      "explanation": "Approval Processes provide structured, auditable approvals with escalation and reassignment.",
+      "difficulty": "medium"
+    },
+    "automation_q15": {
+      "id": "automation_q15",
+      "prompt": "You need to update thousands of records nightly based on criteria and avoid limits. What\u2019s the best direction?",
+      "choices": [
+        "Use Scheduled Flow and consider Batch Apex if complexity grows",
+        "Use a screen flow and have users run it one-by-one",
+        "Use a validation rule to update values",
+        "Use a dashboard refresh"
+      ],
+      "answerIndex": 0,
+      "explanation": "Scheduled automation handles background updates; for complex high-volume, Batch Apex may be needed.",
+      "difficulty": "hard"
+    },
+    "sales_mkt_q1": {
+      "id": "sales_mkt_q1",
+      "prompt": "Sales wants stage-by-stage guidance and key fields on Opportunities. What should you configure?",
+      "choices": [
+        "Sales Path with Guidance for Success",
+        "A single email template for all reps",
+        "A public list view for Opportunities",
+        "A custom fiscal year"
+      ],
+      "answerIndex": 0,
+      "explanation": "Path provides stage guidance and key fields per stage.",
+      "difficulty": "medium"
+    },
+    "sales_mkt_q2": {
+      "id": "sales_mkt_q2",
+      "prompt": "Marketing needs web leads routed automatically to the right team. Which feature supports routing based on criteria?",
+      "choices": [
+        "Lead Assignment Rules",
+        "Case Escalation Rules",
+        "Report Buckets",
+        "Permission Set Groups"
+      ],
+      "answerIndex": 0,
+      "explanation": "Lead Assignment Rules route leads automatically based on rule criteria.",
+      "difficulty": "hard"
+    },
+    "sales_mkt_q3": {
+      "id": "sales_mkt_q3",
+      "prompt": "Different product lines need different opportunity stages. What should you use?",
+      "choices": [
+        "Record Types with different Sales Processes",
+        "A single global picklist for Stage",
+        "A validation rule that changes stage values",
+        "Queues"
+      ],
+      "answerIndex": 0,
+      "explanation": "Record Types can map to different sales processes with different stage picklist values.",
+      "difficulty": "medium"
+    },
+    "sales_mkt_q4": {
+      "id": "sales_mkt_q4",
+      "prompt": "Sales wants stage-by-stage guidance and key fields on Opportunities. What should you configure?",
+      "choices": [
+        "Sales Path with Guidance for Success",
+        "A single email template for all reps",
+        "A public list view for Opportunities",
+        "A custom fiscal year"
+      ],
+      "answerIndex": 0,
+      "explanation": "Path provides stage guidance and key fields per stage.",
+      "difficulty": "hard"
+    },
+    "sales_mkt_q5": {
+      "id": "sales_mkt_q5",
+      "prompt": "Marketing needs web leads routed automatically to the right team. Which feature supports routing based on criteria?",
+      "choices": [
+        "Lead Assignment Rules",
+        "Case Escalation Rules",
+        "Report Buckets",
+        "Permission Set Groups"
+      ],
+      "answerIndex": 0,
+      "explanation": "Lead Assignment Rules route leads automatically based on rule criteria.",
+      "difficulty": "hard"
+    },
+    "sales_mkt_q6": {
+      "id": "sales_mkt_q6",
+      "prompt": "Different product lines need different opportunity stages. What should you use?",
+      "choices": [
+        "Record Types with different Sales Processes",
+        "A single global picklist for Stage",
+        "A validation rule that changes stage values",
+        "Queues"
+      ],
+      "answerIndex": 0,
+      "explanation": "Record Types can map to different sales processes with different stage picklist values.",
+      "difficulty": "medium"
+    },
+    "sales_mkt_q7": {
+      "id": "sales_mkt_q7",
+      "prompt": "Sales wants stage-by-stage guidance and key fields on Opportunities. What should you configure?",
+      "choices": [
+        "Sales Path with Guidance for Success",
+        "A single email template for all reps",
+        "A public list view for Opportunities",
+        "A custom fiscal year"
+      ],
+      "answerIndex": 0,
+      "explanation": "Path provides stage guidance and key fields per stage.",
+      "difficulty": "hard"
+    },
+    "sales_mkt_q8": {
+      "id": "sales_mkt_q8",
+      "prompt": "Marketing needs web leads routed automatically to the right team. Which feature supports routing based on criteria?",
+      "choices": [
+        "Lead Assignment Rules",
+        "Case Escalation Rules",
+        "Report Buckets",
+        "Permission Set Groups"
+      ],
+      "answerIndex": 0,
+      "explanation": "Lead Assignment Rules route leads automatically based on rule criteria.",
+      "difficulty": "medium"
+    },
+    "sales_mkt_q9": {
+      "id": "sales_mkt_q9",
+      "prompt": "Different product lines need different opportunity stages. What should you use?",
+      "choices": [
+        "Record Types with different Sales Processes",
+        "A single global picklist for Stage",
+        "A validation rule that changes stage values",
+        "Queues"
+      ],
+      "answerIndex": 0,
+      "explanation": "Record Types can map to different sales processes with different stage picklist values.",
+      "difficulty": "easy"
+    },
+    "sales_mkt_q10": {
+      "id": "sales_mkt_q10",
+      "prompt": "Sales wants stage-by-stage guidance and key fields on Opportunities. What should you configure?",
+      "choices": [
+        "Sales Path with Guidance for Success",
+        "A single email template for all reps",
+        "A public list view for Opportunities",
+        "A custom fiscal year"
+      ],
+      "answerIndex": 0,
+      "explanation": "Path provides stage guidance and key fields per stage.",
+      "difficulty": "medium"
+    },
+    "sales_mkt_q11": {
+      "id": "sales_mkt_q11",
+      "prompt": "Marketing needs web leads routed automatically to the right team. Which feature supports routing based on criteria?",
+      "choices": [
+        "Lead Assignment Rules",
+        "Case Escalation Rules",
+        "Report Buckets",
+        "Permission Set Groups"
+      ],
+      "answerIndex": 0,
+      "explanation": "Lead Assignment Rules route leads automatically based on rule criteria.",
+      "difficulty": "hard"
+    },
+    "sales_mkt_q12": {
+      "id": "sales_mkt_q12",
+      "prompt": "Different product lines need different opportunity stages. What should you use?",
+      "choices": [
+        "Record Types with different Sales Processes",
+        "A single global picklist for Stage",
+        "A validation rule that changes stage values",
+        "Queues"
+      ],
+      "answerIndex": 0,
+      "explanation": "Record Types can map to different sales processes with different stage picklist values.",
+      "difficulty": "medium"
+    },
+    "sales_mkt_q13": {
+      "id": "sales_mkt_q13",
+      "prompt": "Sales wants stage-by-stage guidance and key fields on Opportunities. What should you configure?",
+      "choices": [
+        "Sales Path with Guidance for Success",
+        "A single email template for all reps",
+        "A public list view for Opportunities",
+        "A custom fiscal year"
+      ],
+      "answerIndex": 0,
+      "explanation": "Path provides stage guidance and key fields per stage.",
+      "difficulty": "hard"
+    },
+    "sales_mkt_q14": {
+      "id": "sales_mkt_q14",
+      "prompt": "Marketing needs web leads routed automatically to the right team. Which feature supports routing based on criteria?",
+      "choices": [
+        "Lead Assignment Rules",
+        "Case Escalation Rules",
+        "Report Buckets",
+        "Permission Set Groups"
+      ],
+      "answerIndex": 0,
+      "explanation": "Lead Assignment Rules route leads automatically based on rule criteria.",
+      "difficulty": "hard"
+    },
+    "sales_mkt_q15": {
+      "id": "sales_mkt_q15",
+      "prompt": "Different product lines need different opportunity stages. What should you use?",
+      "choices": [
+        "Record Types with different Sales Processes",
+        "A single global picklist for Stage",
+        "A validation rule that changes stage values",
+        "Queues"
+      ],
+      "answerIndex": 0,
+      "explanation": "Record Types can map to different sales processes with different stage picklist values.",
+      "difficulty": "hard"
+    },
+    "svc_support_q1": {
+      "id": "svc_support_q1",
+      "prompt": "Support wants incoming Cases routed to the correct queue based on product and priority. What should you configure?",
+      "choices": [
+        "Case Assignment Rules",
+        "Opportunity Teams",
+        "Forecast Categories",
+        "Territory Models"
+      ],
+      "answerIndex": 0,
+      "explanation": "Case Assignment Rules route new cases based on criteria to users or queues.",
+      "difficulty": "medium"
+    },
+    "svc_support_q2": {
+      "id": "svc_support_q2",
+      "prompt": "A support center wants a searchable library of articles for agents and customers. Which feature should you use?",
+      "choices": [
+        "Knowledge",
+        "Campaigns",
+        "Orders",
+        "Topics for Objects only"
+      ],
+      "answerIndex": 0,
+      "explanation": "Knowledge provides article management, search, and publishing.",
+      "difficulty": "medium"
+    },
+    "svc_support_q3": {
+      "id": "svc_support_q3",
+      "prompt": "Support wants SLAs like first response within business hours. Which capability is designed for this?",
+      "choices": [
+        "Entitlements and Milestones",
+        "Chatter Groups",
+        "Lead Scoring",
+        "Web-to-Lead"
+      ],
+      "answerIndex": 0,
+      "explanation": "Entitlements/Milestones track SLA targets and use Business Hours for time calculations.",
+      "difficulty": "hard"
+    },
+    "svc_support_q4": {
+      "id": "svc_support_q4",
+      "prompt": "Support wants incoming Cases routed to the correct queue based on product and priority. What should you configure?",
+      "choices": [
+        "Case Assignment Rules",
+        "Opportunity Teams",
+        "Forecast Categories",
+        "Territory Models"
+      ],
+      "answerIndex": 0,
+      "explanation": "Case Assignment Rules route new cases based on criteria to users or queues.",
+      "difficulty": "medium"
+    },
+    "svc_support_q5": {
+      "id": "svc_support_q5",
+      "prompt": "A support center wants a searchable library of articles for agents and customers. Which feature should you use?",
+      "choices": [
+        "Knowledge",
+        "Campaigns",
+        "Orders",
+        "Topics for Objects only"
+      ],
+      "answerIndex": 0,
+      "explanation": "Knowledge provides article management, search, and publishing.",
+      "difficulty": "hard"
+    },
+    "svc_support_q6": {
+      "id": "svc_support_q6",
+      "prompt": "Support wants SLAs like first response within business hours. Which capability is designed for this?",
+      "choices": [
+        "Entitlements and Milestones",
+        "Chatter Groups",
+        "Lead Scoring",
+        "Web-to-Lead"
+      ],
+      "answerIndex": 0,
+      "explanation": "Entitlements/Milestones track SLA targets and use Business Hours for time calculations.",
+      "difficulty": "medium"
+    },
+    "svc_support_q7": {
+      "id": "svc_support_q7",
+      "prompt": "Support wants incoming Cases routed to the correct queue based on product and priority. What should you configure?",
+      "choices": [
+        "Case Assignment Rules",
+        "Opportunity Teams",
+        "Forecast Categories",
+        "Territory Models"
+      ],
+      "answerIndex": 0,
+      "explanation": "Case Assignment Rules route new cases based on criteria to users or queues.",
+      "difficulty": "hard"
+    },
+    "svc_support_q8": {
+      "id": "svc_support_q8",
+      "prompt": "A support center wants a searchable library of articles for agents and customers. Which feature should you use?",
+      "choices": [
+        "Knowledge",
+        "Campaigns",
+        "Orders",
+        "Topics for Objects only"
+      ],
+      "answerIndex": 0,
+      "explanation": "Knowledge provides article management, search, and publishing.",
+      "difficulty": "hard"
+    },
+    "svc_support_q9": {
+      "id": "svc_support_q9",
+      "prompt": "Support wants SLAs like first response within business hours. Which capability is designed for this?",
+      "choices": [
+        "Entitlements and Milestones",
+        "Chatter Groups",
+        "Lead Scoring",
+        "Web-to-Lead"
+      ],
+      "answerIndex": 0,
+      "explanation": "Entitlements/Milestones track SLA targets and use Business Hours for time calculations.",
+      "difficulty": "medium"
+    },
+    "svc_support_q10": {
+      "id": "svc_support_q10",
+      "prompt": "Support wants incoming Cases routed to the correct queue based on product and priority. What should you configure?",
+      "choices": [
+        "Case Assignment Rules",
+        "Opportunity Teams",
+        "Forecast Categories",
+        "Territory Models"
+      ],
+      "answerIndex": 0,
+      "explanation": "Case Assignment Rules route new cases based on criteria to users or queues.",
+      "difficulty": "medium"
+    },
+    "svc_support_q11": {
+      "id": "svc_support_q11",
+      "prompt": "A support center wants a searchable library of articles for agents and customers. Which feature should you use?",
+      "choices": [
+        "Knowledge",
+        "Campaigns",
+        "Orders",
+        "Topics for Objects only"
+      ],
+      "answerIndex": 0,
+      "explanation": "Knowledge provides article management, search, and publishing.",
+      "difficulty": "medium"
+    },
+    "svc_support_q12": {
+      "id": "svc_support_q12",
+      "prompt": "Support wants SLAs like first response within business hours. Which capability is designed for this?",
+      "choices": [
+        "Entitlements and Milestones",
+        "Chatter Groups",
+        "Lead Scoring",
+        "Web-to-Lead"
+      ],
+      "answerIndex": 0,
+      "explanation": "Entitlements/Milestones track SLA targets and use Business Hours for time calculations.",
+      "difficulty": "medium"
+    },
+    "svc_support_q13": {
+      "id": "svc_support_q13",
+      "prompt": "Support wants incoming Cases routed to the correct queue based on product and priority. What should you configure?",
+      "choices": [
+        "Case Assignment Rules",
+        "Opportunity Teams",
+        "Forecast Categories",
+        "Territory Models"
+      ],
+      "answerIndex": 0,
+      "explanation": "Case Assignment Rules route new cases based on criteria to users or queues.",
+      "difficulty": "medium"
+    },
+    "svc_support_q14": {
+      "id": "svc_support_q14",
+      "prompt": "A support center wants a searchable library of articles for agents and customers. Which feature should you use?",
+      "choices": [
+        "Knowledge",
+        "Campaigns",
+        "Orders",
+        "Topics for Objects only"
+      ],
+      "answerIndex": 0,
+      "explanation": "Knowledge provides article management, search, and publishing.",
+      "difficulty": "easy"
+    },
+    "svc_support_q15": {
+      "id": "svc_support_q15",
+      "prompt": "Support wants SLAs like first response within business hours. Which capability is designed for this?",
+      "choices": [
+        "Entitlements and Milestones",
+        "Chatter Groups",
+        "Lead Scoring",
+        "Web-to-Lead"
+      ],
+      "answerIndex": 0,
+      "explanation": "Entitlements/Milestones track SLA targets and use Business Hours for time calculations.",
+      "difficulty": "easy"
+    },
+    "prod_collab_q1": {
+      "id": "prod_collab_q1",
+      "prompt": "A user needs to schedule a call and track it against an Account. Which activity type is most appropriate?",
+      "choices": [
+        "Event",
+        "Task",
+        "Case",
+        "Campaign"
+      ],
+      "answerIndex": 0,
+      "explanation": "Events represent meetings/calls with start/end times; Tasks are to-dos.",
+      "difficulty": "hard"
+    },
+    "prod_collab_q2": {
+      "id": "prod_collab_q2",
+      "prompt": "A team wants a space to collaborate on a project with controlled access. What should you use?",
+      "choices": [
+        "Chatter Group (public or private as needed)",
+        "A dashboard component",
+        "A validation rule",
+        "A sharing recalculation"
+      ],
+      "answerIndex": 0,
+      "explanation": "Chatter groups are designed for collaboration and can be private.",
+      "difficulty": "easy"
+    },
+    "prod_collab_q3": {
+      "id": "prod_collab_q3",
+      "prompt": "You install an AppExchange managed package. What is true about managed packages?",
+      "choices": [
+        "Components are locked from direct edits; upgrades are controlled by the publisher",
+        "All components can be freely modified like custom objects",
+        "They cannot be uninstalled",
+        "They do not support versioning"
+      ],
+      "answerIndex": 0,
+      "explanation": "Managed packages protect IP and support upgrades; admins configure rather than modify internals.",
+      "difficulty": "medium"
+    },
+    "prod_collab_q4": {
+      "id": "prod_collab_q4",
+      "prompt": "A user needs to schedule a call and track it against an Account. Which activity type is most appropriate?",
+      "choices": [
+        "Event",
+        "Task",
+        "Case",
+        "Campaign"
+      ],
+      "answerIndex": 0,
+      "explanation": "Events represent meetings/calls with start/end times; Tasks are to-dos.",
+      "difficulty": "hard"
+    },
+    "prod_collab_q5": {
+      "id": "prod_collab_q5",
+      "prompt": "A team wants a space to collaborate on a project with controlled access. What should you use?",
+      "choices": [
+        "Chatter Group (public or private as needed)",
+        "A dashboard component",
+        "A validation rule",
+        "A sharing recalculation"
+      ],
+      "answerIndex": 0,
+      "explanation": "Chatter groups are designed for collaboration and can be private.",
+      "difficulty": "easy"
+    },
+    "prod_collab_q6": {
+      "id": "prod_collab_q6",
+      "prompt": "You install an AppExchange managed package. What is true about managed packages?",
+      "choices": [
+        "Components are locked from direct edits; upgrades are controlled by the publisher",
+        "All components can be freely modified like custom objects",
+        "They cannot be uninstalled",
+        "They do not support versioning"
+      ],
+      "answerIndex": 0,
+      "explanation": "Managed packages protect IP and support upgrades; admins configure rather than modify internals.",
+      "difficulty": "easy"
+    },
+    "prod_collab_q7": {
+      "id": "prod_collab_q7",
+      "prompt": "A user needs to schedule a call and track it against an Account. Which activity type is most appropriate?",
+      "choices": [
+        "Event",
+        "Task",
+        "Case",
+        "Campaign"
+      ],
+      "answerIndex": 0,
+      "explanation": "Events represent meetings/calls with start/end times; Tasks are to-dos.",
+      "difficulty": "hard"
+    },
+    "prod_collab_q8": {
+      "id": "prod_collab_q8",
+      "prompt": "A team wants a space to collaborate on a project with controlled access. What should you use?",
+      "choices": [
+        "Chatter Group (public or private as needed)",
+        "A dashboard component",
+        "A validation rule",
+        "A sharing recalculation"
+      ],
+      "answerIndex": 0,
+      "explanation": "Chatter groups are designed for collaboration and can be private.",
+      "difficulty": "easy"
+    },
+    "prod_collab_q9": {
+      "id": "prod_collab_q9",
+      "prompt": "You install an AppExchange managed package. What is true about managed packages?",
+      "choices": [
+        "Components are locked from direct edits; upgrades are controlled by the publisher",
+        "All components can be freely modified like custom objects",
+        "They cannot be uninstalled",
+        "They do not support versioning"
+      ],
+      "answerIndex": 0,
+      "explanation": "Managed packages protect IP and support upgrades; admins configure rather than modify internals.",
+      "difficulty": "medium"
+    },
+    "prod_collab_q10": {
+      "id": "prod_collab_q10",
+      "prompt": "A user needs to schedule a call and track it against an Account. Which activity type is most appropriate?",
+      "choices": [
+        "Event",
+        "Task",
+        "Case",
+        "Campaign"
+      ],
+      "answerIndex": 0,
+      "explanation": "Events represent meetings/calls with start/end times; Tasks are to-dos.",
+      "difficulty": "easy"
+    },
+    "prod_collab_q11": {
+      "id": "prod_collab_q11",
+      "prompt": "A team wants a space to collaborate on a project with controlled access. What should you use?",
+      "choices": [
+        "Chatter Group (public or private as needed)",
+        "A dashboard component",
+        "A validation rule",
+        "A sharing recalculation"
+      ],
+      "answerIndex": 0,
+      "explanation": "Chatter groups are designed for collaboration and can be private.",
+      "difficulty": "medium"
+    },
+    "prod_collab_q12": {
+      "id": "prod_collab_q12",
+      "prompt": "You install an AppExchange managed package. What is true about managed packages?",
+      "choices": [
+        "Components are locked from direct edits; upgrades are controlled by the publisher",
+        "All components can be freely modified like custom objects",
+        "They cannot be uninstalled",
+        "They do not support versioning"
+      ],
+      "answerIndex": 0,
+      "explanation": "Managed packages protect IP and support upgrades; admins configure rather than modify internals.",
+      "difficulty": "medium"
+    },
+    "prod_collab_q13": {
+      "id": "prod_collab_q13",
+      "prompt": "A user needs to schedule a call and track it against an Account. Which activity type is most appropriate?",
+      "choices": [
+        "Event",
+        "Task",
+        "Case",
+        "Campaign"
+      ],
+      "answerIndex": 0,
+      "explanation": "Events represent meetings/calls with start/end times; Tasks are to-dos.",
+      "difficulty": "medium"
+    },
+    "prod_collab_q14": {
+      "id": "prod_collab_q14",
+      "prompt": "A team wants a space to collaborate on a project with controlled access. What should you use?",
+      "choices": [
+        "Chatter Group (public or private as needed)",
+        "A dashboard component",
+        "A validation rule",
+        "A sharing recalculation"
+      ],
+      "answerIndex": 0,
+      "explanation": "Chatter groups are designed for collaboration and can be private.",
+      "difficulty": "medium"
+    },
+    "prod_collab_q15": {
+      "id": "prod_collab_q15",
+      "prompt": "You install an AppExchange managed package. What is true about managed packages?",
+      "choices": [
+        "Components are locked from direct edits; upgrades are controlled by the publisher",
+        "All components can be freely modified like custom objects",
+        "They cannot be uninstalled",
+        "They do not support versioning"
+      ],
+      "answerIndex": 0,
+      "explanation": "Managed packages protect IP and support upgrades; admins configure rather than modify internals.",
+      "difficulty": "medium"
+    },
+    "data_analytics_q1": {
+      "id": "data_analytics_q1",
+      "prompt": "You need to import 50,000 records and update existing ones by External ID. What tool is best?",
+      "choices": [
+        "Data Loader",
+        "Data Import Wizard only",
+        "Manual CSV copy/paste into list view",
+        "A dashboard refresh"
+      ],
+      "answerIndex": 0,
+      "explanation": "Data Loader supports large volumes and upserts using external IDs.",
+      "difficulty": "medium"
+    },
+    "data_analytics_q2": {
+      "id": "data_analytics_q2",
+      "prompt": "Leadership wants a dashboard showing pipeline by region and stage. What is the correct approach?",
+      "choices": [
+        "Create report(s) with correct filters/grouping, then build a dashboard from those reports",
+        "Create a dashboard first; it auto-creates reports",
+        "Export data to Excel only",
+        "Use Setup Audit Trail"
+      ],
+      "answerIndex": 0,
+      "explanation": "Dashboards are built from source reports; design the report structure first.",
+      "difficulty": "medium"
+    },
+    "data_analytics_q3": {
+      "id": "data_analytics_q3",
+      "prompt": "You want to prevent duplicate Accounts based on website and name. Which features should you use?",
+      "choices": [
+        "Matching Rules + Duplicate Rules",
+        "Validation Rules only",
+        "Workflow Rules",
+        "Queues"
+      ],
+      "answerIndex": 0,
+      "explanation": "Matching Rules define identification; Duplicate Rules define actions (block/alert).",
+      "difficulty": "medium"
+    },
+    "data_analytics_q4": {
+      "id": "data_analytics_q4",
+      "prompt": "You need to import 50,000 records and update existing ones by External ID. What tool is best?",
+      "choices": [
+        "Data Loader",
+        "Data Import Wizard only",
+        "Manual CSV copy/paste into list view",
+        "A dashboard refresh"
+      ],
+      "answerIndex": 0,
+      "explanation": "Data Loader supports large volumes and upserts using external IDs.",
+      "difficulty": "medium"
+    },
+    "data_analytics_q5": {
+      "id": "data_analytics_q5",
+      "prompt": "Leadership wants a dashboard showing pipeline by region and stage. What is the correct approach?",
+      "choices": [
+        "Create report(s) with correct filters/grouping, then build a dashboard from those reports",
+        "Create a dashboard first; it auto-creates reports",
+        "Export data to Excel only",
+        "Use Setup Audit Trail"
+      ],
+      "answerIndex": 0,
+      "explanation": "Dashboards are built from source reports; design the report structure first.",
+      "difficulty": "medium"
+    },
+    "data_analytics_q6": {
+      "id": "data_analytics_q6",
+      "prompt": "You want to prevent duplicate Accounts based on website and name. Which features should you use?",
+      "choices": [
+        "Matching Rules + Duplicate Rules",
+        "Validation Rules only",
+        "Workflow Rules",
+        "Queues"
+      ],
+      "answerIndex": 0,
+      "explanation": "Matching Rules define identification; Duplicate Rules define actions (block/alert).",
+      "difficulty": "medium"
+    },
+    "data_analytics_q7": {
+      "id": "data_analytics_q7",
+      "prompt": "You need to import 50,000 records and update existing ones by External ID. What tool is best?",
+      "choices": [
+        "Data Loader",
+        "Data Import Wizard only",
+        "Manual CSV copy/paste into list view",
+        "A dashboard refresh"
+      ],
+      "answerIndex": 0,
+      "explanation": "Data Loader supports large volumes and upserts using external IDs.",
+      "difficulty": "medium"
+    },
+    "data_analytics_q8": {
+      "id": "data_analytics_q8",
+      "prompt": "Leadership wants a dashboard showing pipeline by region and stage. What is the correct approach?",
+      "choices": [
+        "Create report(s) with correct filters/grouping, then build a dashboard from those reports",
+        "Create a dashboard first; it auto-creates reports",
+        "Export data to Excel only",
+        "Use Setup Audit Trail"
+      ],
+      "answerIndex": 0,
+      "explanation": "Dashboards are built from source reports; design the report structure first.",
+      "difficulty": "easy"
+    },
+    "data_analytics_q9": {
+      "id": "data_analytics_q9",
+      "prompt": "You want to prevent duplicate Accounts based on website and name. Which features should you use?",
+      "choices": [
+        "Matching Rules + Duplicate Rules",
+        "Validation Rules only",
+        "Workflow Rules",
+        "Queues"
+      ],
+      "answerIndex": 0,
+      "explanation": "Matching Rules define identification; Duplicate Rules define actions (block/alert).",
+      "difficulty": "hard"
+    },
+    "data_analytics_q10": {
+      "id": "data_analytics_q10",
+      "prompt": "You need to import 50,000 records and update existing ones by External ID. What tool is best?",
+      "choices": [
+        "Data Loader",
+        "Data Import Wizard only",
+        "Manual CSV copy/paste into list view",
+        "A dashboard refresh"
+      ],
+      "answerIndex": 0,
+      "explanation": "Data Loader supports large volumes and upserts using external IDs.",
+      "difficulty": "hard"
+    },
+    "data_analytics_q11": {
+      "id": "data_analytics_q11",
+      "prompt": "Leadership wants a dashboard showing pipeline by region and stage. What is the correct approach?",
+      "choices": [
+        "Create report(s) with correct filters/grouping, then build a dashboard from those reports",
+        "Create a dashboard first; it auto-creates reports",
+        "Export data to Excel only",
+        "Use Setup Audit Trail"
+      ],
+      "answerIndex": 0,
+      "explanation": "Dashboards are built from source reports; design the report structure first.",
+      "difficulty": "hard"
+    },
+    "data_analytics_q12": {
+      "id": "data_analytics_q12",
+      "prompt": "You want to prevent duplicate Accounts based on website and name. Which features should you use?",
+      "choices": [
+        "Matching Rules + Duplicate Rules",
+        "Validation Rules only",
+        "Workflow Rules",
+        "Queues"
+      ],
+      "answerIndex": 0,
+      "explanation": "Matching Rules define identification; Duplicate Rules define actions (block/alert).",
+      "difficulty": "medium"
+    },
+    "data_analytics_q13": {
+      "id": "data_analytics_q13",
+      "prompt": "You need to import 50,000 records and update existing ones by External ID. What tool is best?",
+      "choices": [
+        "Data Loader",
+        "Data Import Wizard only",
+        "Manual CSV copy/paste into list view",
+        "A dashboard refresh"
+      ],
+      "answerIndex": 0,
+      "explanation": "Data Loader supports large volumes and upserts using external IDs.",
+      "difficulty": "easy"
+    },
+    "data_analytics_q14": {
+      "id": "data_analytics_q14",
+      "prompt": "Leadership wants a dashboard showing pipeline by region and stage. What is the correct approach?",
+      "choices": [
+        "Create report(s) with correct filters/grouping, then build a dashboard from those reports",
+        "Create a dashboard first; it auto-creates reports",
+        "Export data to Excel only",
+        "Use Setup Audit Trail"
+      ],
+      "answerIndex": 0,
+      "explanation": "Dashboards are built from source reports; design the report structure first.",
+      "difficulty": "medium"
+    },
+    "data_analytics_q15": {
+      "id": "data_analytics_q15",
+      "prompt": "You want to prevent duplicate Accounts based on website and name. Which features should you use?",
+      "choices": [
+        "Matching Rules + Duplicate Rules",
+        "Validation Rules only",
+        "Workflow Rules",
+        "Queues"
+      ],
+      "answerIndex": 0,
+      "explanation": "Matching Rules define identification; Duplicate Rules define actions (block/alert).",
+      "difficulty": "medium"
+    },
+    "agentforce_ai_q1": {
+      "id": "agentforce_ai_q1",
+      "prompt": "An Agentforce agent fails to update a record a user can edit. What is the most likely root cause?",
+      "choices": [
+        "The agent\u2019s execution context lacks required object/field/record permissions",
+        "The org\u2019s fiscal year is set to standard",
+        "The user pinned the wrong list view",
+        "The report folder is private"
+      ],
+      "answerIndex": 0,
+      "explanation": "Agent actions require the underlying permissions (CRUD/FLS/record access) in the execution context.",
+      "difficulty": "easy"
+    },
+    "agentforce_ai_q2": {
+      "id": "agentforce_ai_q2",
+      "prompt": "Best practice for refining an agent\u2019s instructions in Agent Builder?",
+      "choices": [
+        "Be specific, test in conversation preview, and iterate while validating permissions and data access",
+        "Use vague instructions so the agent can be creative",
+        "Disable sharing rules to ensure the agent can see everything",
+        "Avoid testing to prevent bias"
+      ],
+      "answerIndex": 0,
+      "explanation": "Specific instructions + iterative testing improves reliability; security should never be bypassed.",
+      "difficulty": "easy"
+    },
+    "agentforce_ai_q3": {
+      "id": "agentforce_ai_q3",
+      "prompt": "When should you choose deterministic automation (Flow) over a generative agent approach?",
+      "choices": [
+        "When requirements are rule-based, auditable, and need precise outcomes",
+        "When you want the system to guess missing data",
+        "When you need natural-language conversation only",
+        "Always choose generative agents"
+      ],
+      "answerIndex": 0,
+      "explanation": "Flows are ideal for deterministic, auditable business logic; agents suit conversational/generative tasks.",
+      "difficulty": "hard"
+    },
+    "agentforce_ai_q4": {
+      "id": "agentforce_ai_q4",
+      "prompt": "An Agentforce agent fails to update a record a user can edit. What is the most likely root cause?",
+      "choices": [
+        "The agent\u2019s execution context lacks required object/field/record permissions",
+        "The org\u2019s fiscal year is set to standard",
+        "The user pinned the wrong list view",
+        "The report folder is private"
+      ],
+      "answerIndex": 0,
+      "explanation": "Agent actions require the underlying permissions (CRUD/FLS/record access) in the execution context.",
+      "difficulty": "hard"
+    },
+    "agentforce_ai_q5": {
+      "id": "agentforce_ai_q5",
+      "prompt": "Best practice for refining an agent\u2019s instructions in Agent Builder?",
+      "choices": [
+        "Be specific, test in conversation preview, and iterate while validating permissions and data access",
+        "Use vague instructions so the agent can be creative",
+        "Disable sharing rules to ensure the agent can see everything",
+        "Avoid testing to prevent bias"
+      ],
+      "answerIndex": 0,
+      "explanation": "Specific instructions + iterative testing improves reliability; security should never be bypassed.",
+      "difficulty": "medium"
+    },
+    "agentforce_ai_q6": {
+      "id": "agentforce_ai_q6",
+      "prompt": "When should you choose deterministic automation (Flow) over a generative agent approach?",
+      "choices": [
+        "When requirements are rule-based, auditable, and need precise outcomes",
+        "When you want the system to guess missing data",
+        "When you need natural-language conversation only",
+        "Always choose generative agents"
+      ],
+      "answerIndex": 0,
+      "explanation": "Flows are ideal for deterministic, auditable business logic; agents suit conversational/generative tasks.",
+      "difficulty": "medium"
+    },
+    "agentforce_ai_q7": {
+      "id": "agentforce_ai_q7",
+      "prompt": "An Agentforce agent fails to update a record a user can edit. What is the most likely root cause?",
+      "choices": [
+        "The agent\u2019s execution context lacks required object/field/record permissions",
+        "The org\u2019s fiscal year is set to standard",
+        "The user pinned the wrong list view",
+        "The report folder is private"
+      ],
+      "answerIndex": 0,
+      "explanation": "Agent actions require the underlying permissions (CRUD/FLS/record access) in the execution context.",
+      "difficulty": "medium"
+    },
+    "agentforce_ai_q8": {
+      "id": "agentforce_ai_q8",
+      "prompt": "Best practice for refining an agent\u2019s instructions in Agent Builder?",
+      "choices": [
+        "Be specific, test in conversation preview, and iterate while validating permissions and data access",
+        "Use vague instructions so the agent can be creative",
+        "Disable sharing rules to ensure the agent can see everything",
+        "Avoid testing to prevent bias"
+      ],
+      "answerIndex": 0,
+      "explanation": "Specific instructions + iterative testing improves reliability; security should never be bypassed.",
+      "difficulty": "medium"
+    },
+    "agentforce_ai_q9": {
+      "id": "agentforce_ai_q9",
+      "prompt": "When should you choose deterministic automation (Flow) over a generative agent approach?",
+      "choices": [
+        "When requirements are rule-based, auditable, and need precise outcomes",
+        "When you want the system to guess missing data",
+        "When you need natural-language conversation only",
+        "Always choose generative agents"
+      ],
+      "answerIndex": 0,
+      "explanation": "Flows are ideal for deterministic, auditable business logic; agents suit conversational/generative tasks.",
+      "difficulty": "easy"
+    },
+    "agentforce_ai_q10": {
+      "id": "agentforce_ai_q10",
+      "prompt": "An Agentforce agent fails to update a record a user can edit. What is the most likely root cause?",
+      "choices": [
+        "The agent\u2019s execution context lacks required object/field/record permissions",
+        "The org\u2019s fiscal year is set to standard",
+        "The user pinned the wrong list view",
+        "The report folder is private"
+      ],
+      "answerIndex": 0,
+      "explanation": "Agent actions require the underlying permissions (CRUD/FLS/record access) in the execution context.",
+      "difficulty": "easy"
+    },
+    "agentforce_ai_q11": {
+      "id": "agentforce_ai_q11",
+      "prompt": "Best practice for refining an agent\u2019s instructions in Agent Builder?",
+      "choices": [
+        "Be specific, test in conversation preview, and iterate while validating permissions and data access",
+        "Use vague instructions so the agent can be creative",
+        "Disable sharing rules to ensure the agent can see everything",
+        "Avoid testing to prevent bias"
+      ],
+      "answerIndex": 0,
+      "explanation": "Specific instructions + iterative testing improves reliability; security should never be bypassed.",
+      "difficulty": "easy"
+    },
+    "agentforce_ai_q12": {
+      "id": "agentforce_ai_q12",
+      "prompt": "When should you choose deterministic automation (Flow) over a generative agent approach?",
+      "choices": [
+        "When requirements are rule-based, auditable, and need precise outcomes",
+        "When you want the system to guess missing data",
+        "When you need natural-language conversation only",
+        "Always choose generative agents"
+      ],
+      "answerIndex": 0,
+      "explanation": "Flows are ideal for deterministic, auditable business logic; agents suit conversational/generative tasks.",
+      "difficulty": "medium"
+    },
+    "agentforce_ai_q13": {
+      "id": "agentforce_ai_q13",
+      "prompt": "An Agentforce agent fails to update a record a user can edit. What is the most likely root cause?",
+      "choices": [
+        "The agent\u2019s execution context lacks required object/field/record permissions",
+        "The org\u2019s fiscal year is set to standard",
+        "The user pinned the wrong list view",
+        "The report folder is private"
+      ],
+      "answerIndex": 0,
+      "explanation": "Agent actions require the underlying permissions (CRUD/FLS/record access) in the execution context.",
+      "difficulty": "easy"
+    },
+    "agentforce_ai_q14": {
+      "id": "agentforce_ai_q14",
+      "prompt": "Best practice for refining an agent\u2019s instructions in Agent Builder?",
+      "choices": [
+        "Be specific, test in conversation preview, and iterate while validating permissions and data access",
+        "Use vague instructions so the agent can be creative",
+        "Disable sharing rules to ensure the agent can see everything",
+        "Avoid testing to prevent bias"
+      ],
+      "answerIndex": 0,
+      "explanation": "Specific instructions + iterative testing improves reliability; security should never be bypassed.",
+      "difficulty": "hard"
+    },
+    "agentforce_ai_q15": {
+      "id": "agentforce_ai_q15",
+      "prompt": "When should you choose deterministic automation (Flow) over a generative agent approach?",
+      "choices": [
+        "When requirements are rule-based, auditable, and need precise outcomes",
+        "When you want the system to guess missing data",
+        "When you need natural-language conversation only",
+        "Always choose generative agents"
+      ],
+      "answerIndex": 0,
+      "explanation": "Flows are ideal for deterministic, auditable business logic; agents suit conversational/generative tasks.",
+      "difficulty": "easy"
+    }
+  },
+  "practiceExam": {
+    "id": "sf_admin_practice_exam_60",
+    "title": "Full Practice Exam (60 questions, weighted)",
+    "questionIds": [
+      "svc_support_q6",
+      "automation_q6",
+      "data_analytics_q10",
+      "obj_mgr_q3",
+      "obj_mgr_q8",
+      "automation_q3",
+      "data_analytics_q11",
+      "agentforce_ai_q3",
+      "svc_support_q1",
+      "automation_q2",
+      "obj_mgr_q1",
+      "svc_support_q4",
+      "sales_mkt_q5",
+      "data_analytics_q1",
+      "sales_mkt_q4",
+      "data_analytics_q5",
+      "cfg_setup_q4",
+      "automation_q4",
+      "data_analytics_q6",
+      "cfg_setup_q5",
+      "sales_mkt_q3",
+      "obj_mgr_q2",
+      "agentforce_ai_q4",
+      "automation_q5",
+      "prod_collab_q3",
+      "automation_q7",
+      "cfg_setup_q1",
+      "prod_collab_q6",
+      "automation_q8",
+      "data_analytics_q8",
+      "automation_q1",
+      "sales_mkt_q2",
+      "prod_collab_q1",
+      "automation_q9",
+      "data_analytics_q4",
+      "obj_mgr_q4",
+      "svc_support_q3",
+      "prod_collab_q4",
+      "sales_mkt_q6",
+      "data_analytics_q9",
+      "obj_mgr_q5",
+      "data_analytics_q2",
+      "agentforce_ai_q2",
+      "cfg_setup_q3",
+      "sales_mkt_q1",
+      "svc_support_q5",
+      "cfg_setup_q6",
+      "svc_support_q2",
+      "data_analytics_q7",
+      "prod_collab_q5",
+      "cfg_setup_q7",
+      "agentforce_ai_q1",
+      "cfg_setup_q9",
+      "obj_mgr_q6",
+      "obj_mgr_q7",
+      "obj_mgr_q9",
+      "data_analytics_q3",
+      "cfg_setup_q2",
+      "cfg_setup_q8",
+      "prod_collab_q2"
+    ],
+    "weighting": {
+      "cfg_setup": 9,
+      "obj_mgr": 9,
+      "automation": 9,
+      "sales_mkt": 6,
+      "svc_support": 6,
+      "prod_collab": 6,
+      "data_analytics": 11,
+      "agentforce_ai": 4
+    }
+  }
+}
